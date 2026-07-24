@@ -1,32 +1,42 @@
-# The Hacking Project - Emails
+# 🚗 CarMatch — le Tinder des voitures
 
+Une application web (HTML/CSS/JS pur, sans dépendance ni build) qui reprend
+les codes de Tinder pour swiper une petite annonce de voiture à la fois :
+glissez à droite pour l'ajouter à votre garage, à gauche pour passer, vers
+le haut pour un coup de cœur.
 
-## 📰 The content
-In these exercises,  we had to do a lot of things : 
-* 
+## ✨ Fonctionnalités
 
-**After cloning the repository, make sure to do :**
+- Pile de cartes avec swipe tactile/souris (drag fluide, rotation, snap-back)
+- Boutons ✕ / ★ / ❤ en complément du swipe, et raccourcis clavier (← → ↑)
+- Bouton "annuler" pour revenir sur le dernier choix
+- "Mon garage" : liste des voitures likées, avec compteur
+- Écran de fin avec récapitulatif et bouton "Recommencer"
+- 25 fausses annonces de voitures (marque, modèle, année, prix, kilométrage,
+  carburant, boîte, ville, description)
+- Interface responsive, pensée mobile-first
+
+## 🚀 Lancer le projet
+
+Aucune installation nécessaire, c'est du HTML/CSS/JS statique. Servez le
+dossier avec n'importe quel serveur statique, par exemple :
+
 ```sh
-$ cd Emails
-$ bundle install
-```
-This will install all the dependencies needed for the exercises.
-
-Than you can run the programme with 
-```sh
-$ ruby app.rb
+python3 -m http.server 8000
 ```
 
-## 💎 Gems
+Puis ouvrez `http://localhost:8000` dans votre navigateur.
 
+## 📁 Structure
 
+```
+index.html      # structure de la page
+css/style.css   # styles et animations
+js/cars.js      # jeu de données factices (voitures)
+js/app.js       # logique de l'application (swipe, garage, undo...)
+```
 
-## :european_post_office: The Strasbourg Crew 💪
-Done with @zOmegad, @BrokenPirate, @mxrch, @Runefire32, and myself @OwwllMan
+## 🖼️ Données
 
-<hr>
-
-***It's an exercise from the TheHackingProject bootcamp.***
-
-***> www.thehackingproject.org***
-
+Toutes les voitures et leurs photos sont fictives, générées pour la démo
+(les photos proviennent d'Unsplash à titre d'illustration).

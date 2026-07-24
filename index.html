@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>CarMatch — Le Tinder des voitures</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚗</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-logo">🚗</span>
+      <span class="brand-name">CarMatch</span>
+    </div>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="btn-rewind" title="Annuler le dernier choix" aria-label="Annuler">↺</button>
+      <button class="icon-btn garage-btn" id="btn-garage" title="Mon garage" aria-label="Mon garage">
+        🚘 <span class="badge" id="garage-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="deck-area">
+    <div class="deck" id="deck"></div>
+
+    <div class="empty-state" id="empty-state" hidden>
+      <div class="empty-emoji">🏁</div>
+      <h2>C'est fini !</h2>
+      <p id="empty-summary">Vous avez matché avec <strong>0</strong> voiture(s).</p>
+      <button class="btn primary" id="btn-restart">Recommencer</button>
+    </div>
+  </main>
+
+  <div class="actions">
+    <button class="round-btn nope" id="btn-nope" aria-label="Passer">✕</button>
+    <button class="round-btn superlike" id="btn-super" aria-label="Coup de cœur">★</button>
+    <button class="round-btn like" id="btn-like" aria-label="J'aime">❤</button>
+  </div>
+
+</div>
+
+<div class="modal-overlay" id="garage-modal" hidden>
+  <div class="modal">
+    <div class="modal-header">
+      <h2>🚘 Mon garage</h2>
+      <button class="icon-btn" id="btn-close-garage" aria-label="Fermer">✕</button>
+    </div>
+    <div class="modal-body" id="garage-list"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/cars.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
